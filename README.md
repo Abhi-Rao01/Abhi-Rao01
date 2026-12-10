@@ -1,6 +1,4 @@
-## Hi there 👋
-
- I'm Abhishek! 👋
+## Hi there 👋  I'm Abhishek! 👋
 
 ## 👨‍💻 Who Am I?
 I'm an aspiring IT professional interested in System Administration, IT Infrastructure, and Technical Support. I enjoy learning new technologies, solving technical problems, and building hands-on IT projects.
