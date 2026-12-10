@@ -18,7 +18,7 @@ I'm an aspiring IT professional interested in System Administration, IT Infrastr
 - **Tools:** Git, GitHub, VS Code
 
 
-- **GitHub:** (https://github.com/Abhi-Rao01)
-- **LinkedIn:** (https://www.linkedin.com/in/abhishek-kumar-803655402/)
+- **GitHub:** [My GitHub Profile](https://github.com/Abhi-Rao01)
+- **LinkedIn:** [Contact me](https://www.linkedin.com/in/abhishek-kumar-803655402/)
 
 ---
